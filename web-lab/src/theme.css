@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 11px;
+  --text-xs--line-height: 14px;
+  --text-sm: 12px;
+  --text-sm--line-height: 16px;
+  --text-base: 14px;
+  --text-base--line-height: 20px;
+  --text-lg: 16px;
+  --text-lg--line-height: 22px;
+  --text-xl: 18px;
+  --text-xl--line-height: 24px;
+  --text-2xl: 22px;
+  --text-2xl--line-height: 28px;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #0a0a0c;
+  --bg-2: #0f0f12;
+  --surface: #14141e;
+  --surface-2: #1a1a27;
+  --surface-3: #212131;
+  --text: #e6e6f0;
+  --dim: #7a7a8a;
+  --dim-2: #4a4a5a;
+  --border: #242437;
+  --border-2: #2e2e42;
+  --accent: #22ff88;
+  --accent-dim: #1a9955;
+  --amber: #ffb020;
+  --amber-dim: #8a6020;
+  --red: #ff3b30;
+  --grid: #1a1a27;
+  --radius: 10px;
+  --radius-sm: 6px;
+  --radius-lg: 14px;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  font-variant-ligatures: none;
+}
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* phosphor glow */
+.phosphor-glow {
+  filter: drop-shadow(0 0 8px rgba(34,255,136,0.25));
+}
