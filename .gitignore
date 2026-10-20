@@ -1,0 +1,6 @@
+# Secrets and local environment - never commit real credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
